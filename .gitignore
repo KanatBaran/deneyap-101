@@ -1,0 +1,36 @@
+# İşletim sistemi dosyaları
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Derleme ve önbellek çıktıları (Deneyap IDE / genel C++)
+build/
+dist/
+out/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.tmp
+*.log
+
+# Editör ve IDE ayarları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+
+# Office / Excel geçici kilit dosyaları
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Kişisel / dahili planlama notları (public repoya gitmez)
+/Docs/
