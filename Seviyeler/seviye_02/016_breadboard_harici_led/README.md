@@ -53,12 +53,6 @@ Kodu karta yüklediğinizde breadboard üzerindeki harici LED:
 2. Ardından `D0` pini `LOW` durumuna geçer ve LED **1 saniye** boyunca **söner**.
 3. Bu döngü kart enerjili olduğu sürece düzenli bir ritimle tekrarlanır.
 
-<p align="center">
-  <img src="./docs/calisma_prensibi.gif" alt="Breadboard üzerinde yanıp sönen harici LED" width="520">
-  <br>
-  <em>D0 pinine bağlı harici LED'in 1 saniye aralıklarla yanıp sönmesi</em>
-</p>
-
 <br>
 
 ## Kod (`016_kod.cpp`)

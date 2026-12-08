@@ -43,12 +43,6 @@ Kodu karta yüklediğinizde Deneyap Kart V2 Type-C üzerindeki dahili RGB LED:
 2. Ardından **kırmızı** ve **mavi** kanallar hızlı aralıklarla sırayla yanıp sönerek polis çakarı efekti oluşturur.
 3. Kısa bir beklemeden sonra tüm döngü baştan tekrarlanır.
 
-<p align="center">
-  <img src="./docs/calisma_prensibi.gif" alt="Dahili RGB LED ile trafik lambası ve polis çakarı döngüsü" width="520">
-  <br>
-  <em>Trafik lambası renk geçişleri ve ardından gelen polis çakarı efekti</em>
-</p>
-
 <br>
 
 ## Kod (`002_kod.cpp`)

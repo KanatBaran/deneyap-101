@@ -41,12 +41,6 @@ Kodu karta yüklediğinizde Deneyap Kart V2 Type-C üzerindeki dahili RGB LED:
 2. **1 saniye** boyunca tamamen **söner**.
 3. Kartın enerjisi kesilene kadar bu döngü sürekli tekrarlanır.
 
-<p align="center">
-  <img src="./docs/calisma_prensibi.gif" alt="Dahili RGB LED'in 1 saniye aralıklarla kırmızı yanıp sönmesi" width="520">
-  <br>
-  <em>Dahili RGB LED'in 1 saniye aralıklarla kırmızı yanıp sönmesi</em>
-</p>
-
 <br>
 
 ## Kod (`001_kod.cpp`)
