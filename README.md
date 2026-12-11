@@ -1,8 +1,6 @@
 # Deneyap 101: Deneyap Kart V2 Type-C ile Sıfırdan İleri Seviyeye Açık Kaynak Proje Serisi
 ![Kart](https://img.shields.io/badge/Kart-Deneyap%20Kart%20V2%20Type--C-blue)
 ![IDE](https://img.shields.io/badge/IDE-Deneyap%20IDE-00979D)
-![Seviye](https://img.shields.io/badge/Seviye-Ortaokul%20%E2%86%92%20%C3%9Cniversite-brightgreen)
-![Lisans](https://img.shields.io/badge/Lisans-E%C4%9Fitim%20ve%20Ara%C5%9Ft%C4%B1rma%20(Ticari%20Olmayan)-lightgrey)
 
 **Deneyap 101**, **Deneyap Kart V2 Type-C** ve **Deneyap IDE** kullanılarak kolaydan zora ilerleyen, temiz kod prensiplerine uygun ve detaylı dokümante edilmiş **101 açık kaynak gömülü sistem projesinden** oluşan bir Türkçe eğitim ve referans arşividir. Arşive eklenen bütün projeler fiziksel **Deneyap Kart V2 Type-C** üzerinde test edilip doğrulanmıştır.
 
