@@ -3,7 +3,6 @@
  * Hedef Kitle    : Ortaokul & Lise (Seviye 1 - Sıfır Ekstra Donanım)
  * Dahili Donanım : GPKEY, Seri Port (UART)
  * Konu           : delay() kullanmadan millis() ile zaman ölçme ve bloklamayan akış
- * Not            : Seri Port (RX/TX) aktif olduğu için dahili RGB LED kullanılmaz.
  */
 
 #include "deneyap.h"

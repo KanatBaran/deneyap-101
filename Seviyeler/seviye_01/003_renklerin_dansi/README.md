@@ -29,6 +29,18 @@ Bu projeyi tamamladığınızda şunları öğreneceksiniz:
 
 <br>
 
+## Parlaklık Nasıl Ayarlanıyor? (PWM ve Adreslenebilir LED Farkı)
+
+Bu projede parlaklığı `neopixelWrite()` fonksiyonuna her renk için `0–255` arasında bir sayı göndererek değiştiriyoruz. Burada bilinmesi gereken önemli bir ayrıntı var:
+
+- **Dahili RGB LED adreslenebilir (akıllı) bir LED'dir.** `neopixelWrite()` kartın pininden LED'e yalnızca **dijital renk verisi** (Kırmızı, Yeşil ve Mavi için birer sayı) gönderir; pinde PWM sinyali üretilmez.
+- **PWM işini LED'in kendi içindeki küçük sürücü çip yapar.** Gelen sayıya göre her renk kanalını gözümüzün fark edemeyeceği hızda yakıp söndürerek farklı parlaklık seviyeleri oluşturur.
+- **Seviye 2'deki harici LED projelerinde (Proje 017 ve sonrası) durum farklıdır:** Orada PWM sinyalini doğrudan kartın pini `analogWrite()` / `ledcWrite()` fonksiyonlarıyla üretir.
+
+Yani bu projede öğrendiğiniz *"parlaklığı adım adım artırıp azaltma"* mantığı Seviye 2'de de aynen geçerlidir; değişen yalnızca PWM sinyalini üreten yerdir.
+
+<br>
+
 ## Bağlantı
 
 Deneyap Kart v2 Type-C'yi USB Type-C kablosuyla bilgisayara bağlamanız yeterlidir.

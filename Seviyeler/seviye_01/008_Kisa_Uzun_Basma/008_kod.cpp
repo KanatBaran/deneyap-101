@@ -3,7 +3,6 @@
  * Hedef Kitle    : Ortaokul & Lise (Seviye 1 - Sıfır Ekstra Donanım)
  * Dahili Donanım : GPKEY, Seri Port (UART)
  * Konu           : Basılma süresini ölçme ve basit Sonlu Durum Makinesi (FSM) mantığı
- * Not            : Seri Port (RX/TX) aktif olduğu için dahili RGB LED kullanılmaz.
  */
 
 #include "deneyap.h"

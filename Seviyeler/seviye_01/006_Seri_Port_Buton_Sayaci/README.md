@@ -29,11 +29,9 @@ Bu projeyi tamamladığınızda şunları öğreneceksiniz:
 
 <br>
 
-## Bağlantı ve Donanım Notu
+## Bağlantı
 
 Deneyap Kart'ı USB kablosuyla bilgisayara bağlamanız yeterlidir. Girdi için kart üzerindeki **GPKEY** butonunu kullanacağız *(RESET ve BOOT butonlarıyla karıştırmayın)*.
-
-> **Pin Paylaşımı Uyarısı:** Bu projeden itibaren **Seri Port (`RX`/`TX`)** aktif olduğu için dahili RGB LED ile birlikte kullanılmamalıdır.
 
 <br>
 
@@ -41,9 +39,8 @@ Deneyap Kart'ı USB kablosuyla bilgisayara bağlamanız yeterlidir. Girdi için 
 
 Kodu yükledikten sonra **Seri Monitör**'ü açıp hızı **115200 baud** olarak ayarladığınızda:
 
-1. Kart açıldığında başlangıç mesajı ve `Baslangic Sayaci: 0` görünür.
-2. **GPKEY** butonuna 1. kez bastığınızda `Butona basildi! Toplam Basma Sayisi: 1` yazdırılır.
-3. Butona her bastığınızda sayaç birer birer artarak Seri Monitör'de listelenir.
+1. **GPKEY** butonuna 1. kez bastığınızda `Butona basildi! Toplam Basma Sayisi: 1` yazdırılır.
+2. Butona her bastığınızda sayaç birer birer artarak Seri Monitör'de listelenir.
 
 <br>
 
@@ -58,4 +55,3 @@ Kodu yükledikten sonra **Seri Monitör**'ü açıp hızı **115200 baud** olara
 ## Kod (`006_kod.cpp`)
 
 Projenin koduna klasördeki [`006_kod.cpp`](./006_kod.cpp) dosyasından ulaşabilirsiniz.
-```[cite: 4, 9]

@@ -27,11 +27,9 @@ Bu projeyi tamamladığınızda şunları öğreneceksiniz:
 
 <br>
 
-## Bağlantı ve Donanım Notu
+## Bağlantı
 
 Deneyap Kart'ı USB kablosuyla bilgisayara bağlamanız yeterlidir. Tepki vermek için kart üzerindeki **GPKEY** butonunu kullanacağız *(RESET ve BOOT butonlarıyla karıştırmayın)*.
-
-> **Pin Paylaşımı Uyarısı:** Seri Port (`RX`/`TX`) aktif olduğu için dahili RGB LED ile birlikte kullanılmamalıdır.
 
 <br>
 

@@ -3,7 +3,6 @@
  * Hedef Kitle : Ortaokul & Lise (Seviye 1 - Sıfır Ekstra Donanım)
  * Dahili Donanım : GPKEY, Seri Port (UART)
  * Konu         : Seri Port ekranı (Serial.print / Serial.println), sayaç mantığı ve basit debounce
- * Not          : Seri Port (RX/TX) aktif olduğu için dahili RGB LED kullanılmaz.
  */
 
 #include "deneyap.h"
